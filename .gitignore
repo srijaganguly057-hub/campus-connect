@@ -1,0 +1,6 @@
+campus_data.json
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
